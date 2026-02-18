@@ -8,9 +8,8 @@ Bootstrap Layer – Central dependency wiring and configuration loading.
 UI Layer (Index.php) – Web interface, user input handling, session history, and rendering.
 
 Design Patterns Used 
-Factory Pattern → Dynamic LLM creation
-Strategy Pattern → Swappable 
-AI providers via LLMInterface
-Dependency Injection → LLMService depends on abstraction, 
+Factory Pattern -> Dynamic LLM creation
+Strategy Pattern -> Swappable AI providers via LLMInterface
+Dependency Injection -> LLMService depends on abstraction, 
 
 use Claude AI
